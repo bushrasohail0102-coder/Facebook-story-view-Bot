@@ -1,0 +1,405 @@
+2025-10-11 00:01:37,880 - INFO - Logging initialized.
+2025-10-11 00:01:37,882 - INFO - Found 5 valid profiles: ['Default', 'Profile 1', 'Profile 2', 'Profile 3', 'Profile 4']
+2025-10-11 00:01:44,538 - INFO - ========= STARTING CYCLE #1 =========
+2025-10-11 00:01:44,538 - INFO - Cycle 1 - Processing profile 1/5: Default
+2025-10-11 00:01:44,539 - INFO - --- Starting processing for Profile: Default ---
+2025-10-11 00:01:45,735 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:01:52,754 - INFO - Navigating to https://www.facebook.com/Liaqatofficial...
+2025-10-11 00:01:54,170 - INFO - Page loaded. Waiting for dynamic content...
+2025-10-11 00:02:02,135 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 00:02:04,691 - INFO - 'Not now' popup found. Clicking it.
+2025-10-11 00:02:34,769 - WARNING - Could not dismiss 'Not now' popup (it may not exist): ElementHandle.click: Timeout 30000ms exceeded.
+Call log:
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2025-10-11 00:02:34,773 - INFO - Searching for story thumbnails with enhanced detection (v1.6)...
+2025-10-11 00:02:34,773 - INFO - Trying selector #1: //a[@aria-label and @role="link" and contains(@href, "/stories/")]//div[contains(@style, "padding-bottom: 100%")]
+2025-10-11 00:03:04,781 - WARNING - Selector #1 did not appear in time.
+2025-10-11 00:03:04,784 - INFO - Trying selector #2: //div[@aria-label="View story"]//div[contains(@class, "profile-picture")]
+2025-10-11 00:03:34,800 - WARNING - Selector #2 did not appear in time.
+2025-10-11 00:03:34,804 - INFO - Trying selector #3: div[aria-label*="View story"][role="button"]
+2025-10-11 00:04:04,809 - WARNING - Selector #3 did not appear in time.
+2025-10-11 00:04:04,810 - INFO - Trying selector #4: div[data-pagelet="Stories"] a[aria-label*="Story"]
+2025-10-11 00:04:34,817 - WARNING - Selector #4 did not appear in time.
+2025-10-11 00:04:35,123 - WARNING - No visible stories found on the page for this profile.
+2025-10-11 00:04:35,124 - WARNING - A screenshot has been saved for debugging: debug_screenshots\no_stories_found_Default_20251011_000434.png
+2025-10-11 00:04:35,193 - INFO - Closed story viewer.
+2025-10-11 00:04:38,946 - INFO - --- Finished processing Profile: Default in 174.41s. Stories viewed: 0. Status: NO_STORIES ---
+2025-10-11 00:04:38,947 - INFO - CycleNo: 1 | Profile: Default | StartTime: 2025-10-11 00:01:44 | EndTime: 2025-10-11 00:04:38 | StoriesViewed: 0 | Status: NO_STORIES | Error: Story thumbnail container not found.
+2025-10-11 00:04:38,947 - INFO - Waiting for 113.00 seconds before next profile...
+2025-10-11 00:06:31,950 - INFO - Cycle 1 - Processing profile 2/5: Profile 1
+2025-10-11 00:06:31,951 - INFO - --- Starting processing for Profile: Profile 1 ---
+2025-10-11 00:06:33,743 - ERROR - An unexpected error occurred with profile Profile 1: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+<launched> pid=12580
+Call log:
+  - <launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=12580
+  - [pid=12580] <gracefully close start>
+  - [pid=12580] <kill>
+  - [pid=12580] <will force kill>
+  - [pid=12580] taskkill stdout: SUCCESS: The process with PID 1928 (child process of PID 12580) has been terminated.
+  - [pid=12580] taskkill stderr: ERROR: The process with PID 13232 (child process of PID 12580) could not be terminated.
+Reason: There is no running instance of the task.
+ERROR: The process with PID 11988 (child process of PID 12580) could not be terminated.
+Reason: There is no running instance of the task.
+ERROR: The process with PID 11920 (child process of PID 12580) could not be terminated.
+Reason: There is no running instance of the task.
+ERROR: The process with PID 12580 (child process of PID 3084) could not be terminated.
+Reason: There is no running instance of the task.
+  - [pid=12580] <process did exit: exitCode=2147483651, signal=null>
+  - [pid=12580] starting temporary directories cleanup
+  - [pid=12580] finished temporary directories cleanup
+  - [pid=12580] <gracefully close end>
+
+2025-10-11 00:06:33,746 - INFO - --- Finished processing Profile: Profile 1 in 1.80s. Stories viewed: 0. Status: ERROR ---
+2025-10-11 00:06:33,746 - INFO - CycleNo: 1 | Profile: Profile 1 | StartTime: 2025-10-11 00:06:31 | EndTime: 2025-10-11 00:06:33 | StoriesViewed: 0 | Status: ERROR | Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+<launched> pid=12580
+Call log:
+  - <launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=12580
+  - [pid=12580] <gracefully close start>
+  - [pid=12580] <kill>
+  - [pid=12580] <will force kill>
+  - [pid=12580] taskkill stdout: SUCCESS: The process with PID 1928 (child process of PID 12580) has been terminated.
+  - [pid=12580] taskkill stderr: ERROR: The process with PID 13232 (child process of PID 12580) could not be terminated.
+Reason: There is no running instance of the task.
+ERROR: The process with PID 11988 (child process of PID 12580) could not be terminated.
+Reason: There is no running instance of the task.
+ERROR: The process with PID 11920 (child process of PID 12580) could not be terminated.
+Reason: There is no running instance of the task.
+ERROR: The process with PID 12580 (child process of PID 3084) could not be terminated.
+Reason: There is no running instance of the task.
+  - [pid=12580] <process did exit: exitCode=2147483651, signal=null>
+  - [pid=12580] starting temporary directories cleanup
+  - [pid=12580] finished temporary directories cleanup
+  - [pid=12580] <gracefully close end>
+
+2025-10-11 00:06:33,747 - INFO - Waiting for 127.80 seconds before next profile...
+2025-10-11 00:06:48,736 - INFO - 
+Ctrl-C detected. Shutting down gracefully...
+2025-10-11 00:06:48,739 - INFO - Automation has stopped.
+2025-10-11 00:07:37,371 - INFO - Logging initialized.
+2025-10-11 00:07:37,374 - INFO - Found 5 valid profiles: ['Default', 'Profile 1', 'Profile 2', 'Profile 3', 'Profile 4']
+2025-10-11 00:07:44,905 - INFO - ========= STARTING CYCLE #1 =========
+2025-10-11 00:07:44,906 - INFO - Cycle 1 - Processing profile 1/5: Default
+2025-10-11 00:07:44,906 - INFO - --- Starting processing for Profile: Default ---
+2025-10-11 00:07:46,175 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:07:53,188 - INFO - Navigating to https://www.facebook.com/Liaqatofficial...
+2025-10-11 00:07:54,537 - INFO - Page loaded. Waiting for dynamic content...
+2025-10-11 00:08:00,418 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 00:08:04,348 - INFO - Searching for story using hover-and-click method (v1.7)...
+2025-10-11 00:08:04,349 - INFO - Attempting to hover over profile picture area: //div[contains(@data-pagelet, "Profile") or contains(@data-pagelet, "Page")]//div[@role="button"]
+2025-10-11 00:08:34,360 - ERROR - Error during hover-and-click process: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("//div[contains(@data-pagelet, \"Profile\") or contains(@data-pagelet, \"Page\")]//div[@role=\"button\"]") to be visible
+
+2025-10-11 00:08:34,545 - WARNING - No visible stories found using the hover method.
+2025-10-11 00:08:34,546 - WARNING - A screenshot has been saved for debugging: debug_screenshots\no_stories_found_Default_20251011_000834.png
+2025-10-11 00:08:34,609 - INFO - Closed story viewer.
+2025-10-11 00:08:38,365 - INFO - --- Finished processing Profile: Default in 53.46s. Stories viewed: 0. Status: NO_STORIES ---
+2025-10-11 00:08:38,366 - INFO - CycleNo: 1 | Profile: Default | StartTime: 2025-10-11 00:07:44 | EndTime: 2025-10-11 00:08:38 | StoriesViewed: 0 | Status: NO_STORIES | Error: Story thumbnail not found after hover.
+2025-10-11 00:08:38,367 - INFO - Waiting for 103.96 seconds before next profile...
+2025-10-11 00:10:22,327 - INFO - Cycle 1 - Processing profile 2/5: Profile 1
+2025-10-11 00:10:34,098 - INFO - --- Starting processing for Profile: Profile 1 ---
+2025-10-11 00:10:35,726 - ERROR - An unexpected error occurred with profile Profile 1: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+<launched> pid=14280
+Call log:
+  - <launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=14280
+  - [pid=14280] <gracefully close start>
+  - [pid=14280] <kill>
+  - [pid=14280] <will force kill>
+  - [pid=14280] taskkill stdout: SUCCESS: The process with PID 13912 (child process of PID 14280) has been terminated.
+  - [pid=14280] taskkill stderr: ERROR: The process with PID 3744 (child process of PID 14280) could not be terminated.
+Reason: The operation attempted is not supported.
+ERROR: The process with PID 1508 (child process of PID 14280) could not be terminated.
+Reason: The operation attempted is not supported.
+ERROR: The process with PID 14280 (child process of PID 12792) could not be terminated.
+Reason: There is no running instance of the task.
+  - [pid=14280] <process did exit: exitCode=2147483651, signal=null>
+  - [pid=14280] starting temporary directories cleanup
+  - [pid=14280] finished temporary directories cleanup
+  - [pid=14280] <gracefully close end>
+
+2025-10-11 00:10:35,729 - INFO - --- Finished processing Profile: Profile 1 in 1.63s. Stories viewed: 0. Status: ERROR ---
+2025-10-11 00:10:35,729 - INFO - CycleNo: 1 | Profile: Profile 1 | StartTime: 2025-10-11 00:10:34 | EndTime: 2025-10-11 00:10:35 | StoriesViewed: 0 | Status: ERROR | Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+<launched> pid=14280
+Call log:
+  - <launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=14280
+  - [pid=14280] <gracefully close start>
+  - [pid=14280] <kill>
+  - [pid=14280] <will force kill>
+  - [pid=14280] taskkill stdout: SUCCESS: The process with PID 13912 (child process of PID 14280) has been terminated.
+  - [pid=14280] taskkill stderr: ERROR: The process with PID 3744 (child process of PID 14280) could not be terminated.
+Reason: The operation attempted is not supported.
+ERROR: The process with PID 1508 (child process of PID 14280) could not be terminated.
+Reason: The operation attempted is not supported.
+ERROR: The process with PID 14280 (child process of PID 12792) could not be terminated.
+Reason: There is no running instance of the task.
+  - [pid=14280] <process did exit: exitCode=2147483651, signal=null>
+  - [pid=14280] starting temporary directories cleanup
+  - [pid=14280] finished temporary directories cleanup
+  - [pid=14280] <gracefully close end>
+
+2025-10-11 00:10:35,730 - INFO - Waiting for 98.16 seconds before next profile...
+2025-10-11 00:10:38,975 - INFO - 
+Ctrl-C detected. Shutting down gracefully...
+2025-10-11 00:10:38,977 - INFO - Automation has stopped.
+2025-10-11 00:10:46,848 - INFO - Logging initialized.
+2025-10-11 00:10:46,852 - INFO - Found 5 valid profiles: ['Default', 'Profile 1', 'Profile 2', 'Profile 3', 'Profile 4']
+2025-10-11 00:10:54,728 - INFO - ========= STARTING CYCLE #1 =========
+2025-10-11 00:10:54,729 - INFO - Cycle 1 - Processing profile 1/5: Default
+2025-10-11 00:10:54,729 - INFO - --- Starting processing for Profile: Default ---
+2025-10-11 00:10:55,972 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:11:02,987 - INFO - Navigating to https://www.facebook.com/Liaqatofficial...
+2025-10-11 00:11:04,807 - INFO - Page loaded. Waiting for dynamic content...
+2025-10-11 00:11:12,881 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 00:11:16,356 - INFO - Searching for story using click-and-reveal method (v1.8)...
+2025-10-11 00:11:16,357 - INFO - Attempting to click profile picture area: //div[contains(@data-pagelet, "Profile") or contains(@data-pagelet, "Page")]//div[@aria-label and @role="button"]
+2025-10-11 00:11:46,381 - ERROR - Error during click-and-reveal process: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("//div[contains(@data-pagelet, \"Profile\") or contains(@data-pagelet, \"Page\")]//div[@aria-label and @role=\"button\"]") to be visible
+
+2025-10-11 00:11:46,639 - WARNING - No visible stories found using the click-and-reveal method.
+2025-10-11 00:11:46,640 - WARNING - A screenshot has been saved for debugging: debug_screenshots\no_stories_found_Default_20251011_001146.png
+2025-10-11 00:11:46,705 - INFO - Closed story viewer.
+2025-10-11 00:11:51,862 - INFO - --- Finished processing Profile: Default in 57.13s. Stories viewed: 0. Status: NO_STORIES ---
+2025-10-11 00:11:51,863 - INFO - CycleNo: 1 | Profile: Default | StartTime: 2025-10-11 00:10:54 | EndTime: 2025-10-11 00:11:51 | StoriesViewed: 0 | Status: NO_STORIES | Error: Story thumbnail not found after click.
+2025-10-11 00:11:51,863 - INFO - Waiting for 114.72 seconds before next profile...
+2025-10-11 00:13:46,596 - INFO - Cycle 1 - Processing profile 2/5: Profile 1
+2025-10-11 00:13:46,653 - INFO - --- Starting processing for Profile: Profile 1 ---
+2025-10-11 00:13:49,306 - ERROR - An unexpected error occurred with profile Profile 1: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+<launched> pid=7568
+Call log:
+  - <launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=7568
+  - [pid=7568] <gracefully close start>
+  - [pid=7568] <kill>
+  - [pid=7568] <will force kill>
+  - [pid=7568] taskkill stderr: ERROR: The process "7568" not found.
+  - [pid=7568] <process did exit: exitCode=2147483651, signal=null>
+  - [pid=7568] starting temporary directories cleanup
+  - [pid=7568] finished temporary directories cleanup
+  - [pid=7568] <gracefully close end>
+
+2025-10-11 00:13:49,309 - INFO - --- Finished processing Profile: Profile 1 in 2.66s. Stories viewed: 0. Status: ERROR ---
+2025-10-11 00:13:49,309 - INFO - CycleNo: 1 | Profile: Profile 1 | StartTime: 2025-10-11 00:13:46 | EndTime: 2025-10-11 00:13:49 | StoriesViewed: 0 | Status: ERROR | Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+<launched> pid=7568
+Call log:
+  - <launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=7568
+  - [pid=7568] <gracefully close start>
+  - [pid=7568] <kill>
+  - [pid=7568] <will force kill>
+  - [pid=7568] taskkill stderr: ERROR: The process "7568" not found.
+  - [pid=7568] <process did exit: exitCode=2147483651, signal=null>
+  - [pid=7568] starting temporary directories cleanup
+  - [pid=7568] finished temporary directories cleanup
+  - [pid=7568] <gracefully close end>
+
+2025-10-11 00:13:49,310 - INFO - Waiting for 99.94 seconds before next profile...
+2025-10-11 00:15:29,249 - INFO - Cycle 1 - Processing profile 3/5: Profile 2
+2025-10-11 00:15:29,250 - INFO - --- Starting processing for Profile: Profile 2 ---
+2025-10-11 00:15:30,658 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:15:37,669 - INFO - Navigating to https://www.facebook.com/Liaqatofficial...
+2025-10-11 00:15:39,432 - INFO - Page loaded. Waiting for dynamic content...
+2025-10-11 00:15:48,191 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 00:15:52,079 - INFO - Searching for story using click-and-reveal method (v1.8)...
+2025-10-11 00:15:52,081 - INFO - Attempting to click profile picture area: //div[contains(@data-pagelet, "Profile") or contains(@data-pagelet, "Page")]//div[@aria-label and @role="button"]
+2025-10-11 00:16:22,090 - ERROR - Error during click-and-reveal process: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("//div[contains(@data-pagelet, \"Profile\") or contains(@data-pagelet, \"Page\")]//div[@aria-label and @role=\"button\"]") to be visible
+
+2025-10-11 00:16:22,223 - WARNING - No visible stories found using the click-and-reveal method.
+2025-10-11 00:16:22,224 - WARNING - A screenshot has been saved for debugging: debug_screenshots\no_stories_found_Profile 2_20251011_001622.png
+2025-10-11 00:16:22,307 - INFO - Closed story viewer.
+2025-10-11 00:16:26,384 - INFO - --- Finished processing Profile: Profile 2 in 57.13s. Stories viewed: 0. Status: NO_STORIES ---
+2025-10-11 00:16:26,384 - INFO - CycleNo: 1 | Profile: Profile 2 | StartTime: 2025-10-11 00:15:29 | EndTime: 2025-10-11 00:16:26 | StoriesViewed: 0 | Status: NO_STORIES | Error: Story thumbnail not found after click.
+2025-10-11 00:16:26,385 - INFO - Waiting for 92.74 seconds before next profile...
+2025-10-11 00:17:59,121 - INFO - Cycle 1 - Processing profile 4/5: Profile 3
+2025-10-11 00:17:59,122 - INFO - --- Starting processing for Profile: Profile 3 ---
+2025-10-11 00:18:00,659 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:18:07,691 - INFO - Navigating to https://www.facebook.com/Liaqatofficial...
+2025-10-11 00:18:07,712 - ERROR - An unexpected error occurred with profile Profile 3: Page.goto: Target page, context or browser has been closed
+2025-10-11 00:18:07,712 - INFO - --- Finished processing Profile: Profile 3 in 8.59s. Stories viewed: 0. Status: ERROR ---
+2025-10-11 00:18:07,713 - INFO - CycleNo: 1 | Profile: Profile 3 | StartTime: 2025-10-11 00:17:59 | EndTime: 2025-10-11 00:18:07 | StoriesViewed: 0 | Status: ERROR | Error: Page.goto: Target page, context or browser has been closed
+2025-10-11 00:18:07,713 - INFO - Waiting for 134.16 seconds before next profile...
+2025-10-11 00:18:11,630 - INFO - 
+Ctrl-C detected. Shutting down gracefully...
+2025-10-11 00:18:11,632 - INFO - Automation has stopped.
+2025-10-11 00:18:19,603 - INFO - Logging initialized.
+2025-10-11 00:18:19,607 - INFO - Found 5 valid profiles: ['Default', 'Profile 1', 'Profile 2', 'Profile 3', 'Profile 4']
+2025-10-11 00:18:27,191 - INFO - ========= STARTING CYCLE #1 =========
+2025-10-11 00:18:27,194 - INFO - Cycle 1 - Processing profile 1/5: Default
+2025-10-11 00:18:27,194 - INFO - --- Starting processing for Profile: Default ---
+2025-10-11 00:18:28,353 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:18:35,364 - INFO - Navigating to https://www.facebook.com/profile.php?id=100079876727696...
+2025-10-11 00:18:37,552 - INFO - Page loaded. Waiting for dynamic content...
+2025-10-11 00:18:46,231 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 00:18:48,390 - INFO - Searching for story using click-and-reveal method (v1.9)...
+2025-10-11 00:18:48,393 - INFO - Attempting to click profile picture area: //div[@data-pagelet="ProfileTimeline"]//div[@aria-label][@role="button"]
+2025-10-11 00:19:18,400 - ERROR - Error during click-and-reveal process: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("//div[@data-pagelet=\"ProfileTimeline\"]//div[@aria-label][@role=\"button\"]") to be visible
+
+2025-10-11 00:19:18,632 - WARNING - No visible stories found using the click-and-reveal method.
+2025-10-11 00:19:18,633 - WARNING - A screenshot has been saved for debugging: debug_screenshots\no_stories_found_Default_20251011_001918.png
+2025-10-11 00:19:18,693 - INFO - Closed story viewer.
+2025-10-11 00:19:21,192 - INFO - --- Finished processing Profile: Default in 54.00s. Stories viewed: 0. Status: NO_STORIES ---
+2025-10-11 00:19:21,193 - INFO - CycleNo: 1 | Profile: Default | StartTime: 2025-10-11 00:18:27 | EndTime: 2025-10-11 00:19:21 | StoriesViewed: 0 | Status: NO_STORIES | Error: Story thumbnail not found after click.
+2025-10-11 00:19:21,194 - INFO - Waiting for 139.38 seconds before next profile...
+2025-10-11 00:21:40,569 - INFO - Cycle 1 - Processing profile 2/5: Profile 1
+2025-10-11 00:21:40,570 - INFO - --- Starting processing for Profile: Profile 1 ---
+2025-10-11 00:21:43,183 - ERROR - An unexpected error occurred with profile Profile 1: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+<launched> pid=11668
+Call log:
+  - <launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=11668
+  - [pid=11668] <gracefully close start>
+  - [pid=11668] <kill>
+  - [pid=11668] <will force kill>
+  - [pid=11668] taskkill stdout: SUCCESS: The process with PID 13620 (child process of PID 2428) has been terminated.
+SUCCESS: The process with PID 2428 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 264 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 13180 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 6640 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 14300 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 13532 (child process of PID 11668) has been terminated.
+  - [pid=11668] taskkill stderr: ERROR: The process with PID 11668 (child process of PID 14020) could not be terminated.
+Reason: There is no running instance of the task.
+  - [pid=11668] <process did exit: exitCode=2147483651, signal=null>
+  - [pid=11668] starting temporary directories cleanup
+  - [pid=11668] finished temporary directories cleanup
+  - [pid=11668] <gracefully close end>
+
+2025-10-11 00:21:43,186 - INFO - --- Finished processing Profile: Profile 1 in 2.62s. Stories viewed: 0. Status: ERROR ---
+2025-10-11 00:21:43,186 - INFO - CycleNo: 1 | Profile: Profile 1 | StartTime: 2025-10-11 00:21:40 | EndTime: 2025-10-11 00:21:43 | StoriesViewed: 0 | Status: ERROR | Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+<launched> pid=11668
+Call log:
+  - <launching> I:\centbrowser_5.2.1168.83_x64_portable\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --no-sandbox --profile-directory=Profile 1 --disable-gpu --no-sandbox --disable-session-crashed-bubble --user-data-dir=I:\centbrowser_5.2.1168.83_x64_portable\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=11668
+  - [pid=11668] <gracefully close start>
+  - [pid=11668] <kill>
+  - [pid=11668] <will force kill>
+  - [pid=11668] taskkill stdout: SUCCESS: The process with PID 13620 (child process of PID 2428) has been terminated.
+SUCCESS: The process with PID 2428 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 264 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 13180 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 6640 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 14300 (child process of PID 11668) has been terminated.
+SUCCESS: The process with PID 13532 (child process of PID 11668) has been terminated.
+  - [pid=11668] taskkill stderr: ERROR: The process with PID 11668 (child process of PID 14020) could not be terminated.
+Reason: There is no running instance of the task.
+  - [pid=11668] <process did exit: exitCode=2147483651, signal=null>
+  - [pid=11668] starting temporary directories cleanup
+  - [pid=11668] finished temporary directories cleanup
+  - [pid=11668] <gracefully close end>
+
+2025-10-11 00:21:43,188 - INFO - Waiting for 113.41 seconds before next profile...
+2025-10-11 00:23:36,598 - INFO - Cycle 1 - Processing profile 3/5: Profile 2
+2025-10-11 00:23:36,602 - INFO - --- Starting processing for Profile: Profile 2 ---
+2025-10-11 00:23:38,121 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:23:45,137 - INFO - Navigating to https://www.facebook.com/profile.php?id=100079876727696...
+2025-10-11 00:23:46,110 - INFO - Page loaded. Waiting for dynamic content...
+2025-10-11 00:23:54,751 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 00:23:57,160 - INFO - Searching for story using click-and-reveal method (v1.9)...
+2025-10-11 00:23:57,161 - INFO - Attempting to click profile picture area: //div[@data-pagelet="ProfileTimeline"]//div[@aria-label][@role="button"]
+2025-10-11 00:24:27,176 - ERROR - Error during click-and-reveal process: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("//div[@data-pagelet=\"ProfileTimeline\"]//div[@aria-label][@role=\"button\"]") to be visible
+
+2025-10-11 00:24:27,333 - WARNING - No visible stories found using the click-and-reveal method.
+2025-10-11 00:24:27,334 - WARNING - A screenshot has been saved for debugging: debug_screenshots\no_stories_found_Profile 2_20251011_002427.png
+2025-10-11 00:24:27,423 - INFO - Closed story viewer.
+2025-10-11 00:24:30,044 - INFO - --- Finished processing Profile: Profile 2 in 53.44s. Stories viewed: 0. Status: NO_STORIES ---
+2025-10-11 00:24:30,045 - INFO - CycleNo: 1 | Profile: Profile 2 | StartTime: 2025-10-11 00:23:36 | EndTime: 2025-10-11 00:24:30 | StoriesViewed: 0 | Status: NO_STORIES | Error: Story thumbnail not found after click.
+2025-10-11 00:24:30,046 - INFO - Waiting for 125.54 seconds before next profile...
+2025-10-11 00:26:35,583 - INFO - Cycle 1 - Processing profile 4/5: Profile 3
+2025-10-11 00:26:35,584 - INFO - --- Starting processing for Profile: Profile 3 ---
+2025-10-11 00:26:37,126 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:26:44,138 - INFO - Navigating to https://www.facebook.com/profile.php?id=100079876727696...
+2025-10-11 00:26:45,474 - INFO - Page loaded. Waiting for dynamic content...
+2025-10-11 00:26:52,626 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 00:26:55,848 - INFO - Searching for story using click-and-reveal method (v1.9)...
+2025-10-11 00:26:55,850 - INFO - Attempting to click profile picture area: //div[@data-pagelet="ProfileTimeline"]//div[@aria-label][@role="button"]
+2025-10-11 00:27:25,859 - ERROR - Error during click-and-reveal process: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("//div[@data-pagelet=\"ProfileTimeline\"]//div[@aria-label][@role=\"button\"]") to be visible
+
+2025-10-11 00:27:26,003 - WARNING - No visible stories found using the click-and-reveal method.
+2025-10-11 00:27:26,004 - WARNING - A screenshot has been saved for debugging: debug_screenshots\no_stories_found_Profile 3_20251011_002725.png
+2025-10-11 00:27:26,090 - INFO - Closed story viewer.
+2025-10-11 00:27:30,246 - INFO - --- Finished processing Profile: Profile 3 in 54.66s. Stories viewed: 0. Status: NO_STORIES ---
+2025-10-11 00:27:30,247 - INFO - CycleNo: 1 | Profile: Profile 3 | StartTime: 2025-10-11 00:26:35 | EndTime: 2025-10-11 00:27:30 | StoriesViewed: 0 | Status: NO_STORIES | Error: Story thumbnail not found after click.
+2025-10-11 00:27:30,247 - INFO - Waiting for 116.36 seconds before next profile...
+2025-10-11 00:29:26,610 - INFO - Cycle 1 - Processing profile 5/5: Profile 4
+2025-10-11 00:29:26,611 - INFO - --- Starting processing for Profile: Profile 4 ---
+2025-10-11 00:29:27,911 - INFO - Browser launched. Waiting 7 seconds for it to stabilize...
+2025-10-11 00:29:34,924 - INFO - Navigating to https://www.facebook.com/profile.php?id=100079876727696...
+2025-10-11 00:29:36,409 - INFO - Page loaded. Waiting for dynamic content...
+2025-10-11 00:29:43,195 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 00:29:46,096 - INFO - Searching for story using click-and-reveal method (v1.9)...
+2025-10-11 00:29:46,098 - INFO - Attempting to click profile picture area: //div[@data-pagelet="ProfileTimeline"]//div[@aria-label][@role="button"]
+2025-10-11 09:02:20,964 - INFO - Logging initialized.
+2025-10-11 09:02:20,998 - INFO - Found 5 valid profiles: ['Default', 'Profile 1', 'Profile 2', 'Profile 3', 'Profile 4']
+2025-10-11 09:02:28,359 - INFO - ========= STARTING CYCLE #1 =========
+2025-10-11 09:02:28,360 - INFO - Cycle 1 - Processing profile 1/5: Default
+2025-10-11 09:02:28,360 - INFO - --- Starting processing for Profile: Default ---
+2025-10-11 09:02:28,361 - INFO - Launching browser as a separate process...
+2025-10-11 09:02:28,802 - INFO - Waiting 15 seconds for browser to initialize and load page...
+2025-10-11 09:02:56,104 - INFO - Connecting Playwright to browser on port 9222...
+2025-10-11 09:02:56,640 - INFO - Successfully connected. Waiting for dynamic content...
+2025-10-11 09:03:03,814 - INFO - Performing a small scroll to mimic human behavior...
+2025-10-11 09:03:07,767 - INFO - Searching for story using click-and-reveal method (v1.9)...
+2025-10-11 09:03:07,769 - INFO - Attempting to click profile picture area: //div[@data-pagelet="ProfileTimeline"]//div[@aria-label][@role="button"]
+2025-10-11 09:03:37,815 - ERROR - Error during click-and-reveal process: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("//div[@data-pagelet=\"ProfileTimeline\"]//div[@aria-label][@role=\"button\"]") to be visible
+
+2025-10-11 09:03:38,187 - WARNING - No visible stories found using the click-and-reveal method.
+2025-10-11 09:03:38,188 - WARNING - A screenshot has been saved for debugging: debug_screenshots\no_stories_found_Default_20251011_090337.png
+2025-10-11 09:03:38,246 - INFO - Terminating browser process...
+2025-10-11 09:03:38,254 - INFO - Browser process and children terminated successfully.
+2025-10-11 09:03:38,261 - INFO - --- Finished processing Profile: Default in 69.90s. Stories viewed: 0. Status: NO_STORIES ---
+2025-10-11 09:03:38,261 - INFO - CycleNo: 1 | Profile: Default | StartTime: 2025-10-11 09:02:28 | EndTime: 2025-10-11 09:03:38 | StoriesViewed: 0 | Status: NO_STORIES | Error: Story thumbnail not found after click.
+2025-10-11 09:03:38,262 - INFO - Waiting for 146.60 seconds before next profile...
+2025-10-11 09:32:13,490 - INFO - Logging initialized.
+2025-10-11 09:32:14,292 - WARNING - Chrome path not specified or invalid in config. Auto-detecting...
+2025-10-11 09:32:14,299 - ERROR - Could not find Chrome. Please specify the path in config.json

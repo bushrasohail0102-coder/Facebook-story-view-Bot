@@ -1,0 +1,16 @@
+{
+  "chrome_path": "I:\\centbrowser_5.2.1168.83_x64_portable\\chrome.exe",
+  "profiles_path": "I:\\centbrowser_5.2.1168.83_x64_portable\\User Data",
+  "target_url": "https://www.facebook.com/profile.php?id=100079876727696",
+  "gap_between_profiles_min": 2,
+  "gap_random_range_sec": 30,
+  "view_time_per_story_sec": 7,
+  "view_time_random_sec": 2,
+  "max_time_per_profile_min": 6,
+  "cycle_cooldown_min": 10,
+  "cycle_random_jitter_min": 3,
+  "num_cycles": 0,
+  "randomize_profile_order": false,
+  "enable_logging": true
+}
+
